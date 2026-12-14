@@ -1,0 +1,18 @@
+node_modules
+dist
+coverage
+playwright-report
+test-results
+*.tsbuildinfo
+src-tauri/target
+src-tauri/gen
+android/app/build
+android/.gradle
+android/build
+.DS_Store
+
+# Android local SDK path
+android/local.properties
+
+pv.err
+pv.out
